@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap');
+
+:root {
+  font-family: 'Space Grotesk', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  color: #0f172a;
+  background-color: #eef3ff;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #f7faff, #eef3ff 40%, #e5edff 70%);
+  min-height: 100vh;
+  color: #0f172a;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: 18px;
+}
+
+.btn {
+  border-radius: 12px;
+}
+
+a {
+  color: inherit;
+}
+
+.vue-grid-layout {
+  min-height: 420px;
+}
+
+.vue-grid-item {
+  transition: all 0.2s ease;
+}
